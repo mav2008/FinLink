@@ -1,0 +1,137 @@
+src/app/components/onboarding/progressIndicator.tsx:25: trailing whitespace.
+[32m+[m[32m    <div className="flex flex-col items-center gap-4 p-6 w-full  max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl[m[41m [m
+src/app/components/onboarding/progressIndicator.tsx:31: trailing whitespace.
+[32m+[m[32m    const isCurrent = stepNumber === currentStep[m[41m [m
+src/app/components/onboarding/progressIndicator.tsx:37: trailing whitespace.
+[32m+[m[41m  [m
+src/app/components/onboarding/progressIndicator.tsx:53: trailing whitespace.
+[32m+[m[32m</div>[m[41m [m
+src/app/onboarding/identity/page.tsx:41: trailing whitespace.
+[32m+[m[41m      [m
+src/app/onboarding/identity/page.tsx:56: trailing whitespace.
+[32m+[m[41m            [m
+src/app/onboarding/identity/page.tsx:61: trailing whitespace.
+[32m+[m[41m              [m
+src/app/onboarding/identity/page.tsx:67: trailing whitespace.
+[32m+[m[32m                    <button[m[41m [m
+src/app/onboarding/identity/page.tsx:68: trailing whitespace.
+[32m+[m[32m                    type="button"[m[41m [m
+src/app/onboarding/identity/page.tsx:69: trailing whitespace.
+[32m+[m[32m                      key={label}[m[41m [m
+src/app/onboarding/identity/page.tsx:81: trailing whitespace.
+[32m+[m[32m                    </button>[m[41m [m
+src/app/onboarding/identity/page.tsx:91: trailing whitespace.
+[32m+[m[32m                <input[m[41m [m
+src/app/onboarding/identity/page.tsx:92: trailing whitespace.
+[32m+[m[32m                  type="text"[m[41m [m
+src/app/onboarding/identity/page.tsx:93: trailing whitespace.
+[32m+[m[32m                  inputMode="numeric"[m[41m [m
+src/app/onboarding/identity/page.tsx:94: trailing whitespace.
+[32m+[m[32m                  id="idNumber"[m[41m [m
+src/app/onboarding/identity/page.tsx:95: trailing whitespace.
+[32m+[m[32m                  placeholder={idFieldConfig[selectedIdType].placeholder}[m[41m [m
+src/app/onboarding/identity/page.tsx:96: trailing whitespace.
+[32m+[m[32m                  value={idNumber}[m[41m [m
+src/app/onboarding/identity/page.tsx:127: trailing whitespace.
+[32m+[m[41m              [m
+src/app/onboarding/identity/page.tsx:134: trailing whitespace.
+[32m+[m[32m              </Link>[m[41m [m
+src/app/onboarding/identity/page.tsx:137: trailing whitespace.
+[32m+[m[32m                type="button"[m[41m [m
+src/app/onboarding/identity/page.tsx:138: trailing whitespace.
+[32m+[m[32m                disabled={!isFormValid}[m[41m [m
+src/app/onboarding/identity/page.tsx:139: trailing whitespace.
+[32m+[m[32m                onClick={() => router.push("/onboarding/verification")}[m[41m [m
+src/app/onboarding/identity/page.tsx:144: trailing whitespace.
+[32m+[m[32m              </button>[m[41m [m
+src/app/onboarding/kyc/page.tsx:11: trailing whitespace.
+[32m+[m[41m      [m
+src/app/onboarding/kyc/page.tsx:14: trailing whitespace.
+[32m+[m[41m        [m
+src/app/onboarding/kyc/page.tsx:17: trailing whitespace.
+[32m+[m[41m          [m
+src/app/onboarding/kyc/page.tsx:21: trailing whitespace.
+[32m+[m[41m          [m
+src/app/onboarding/kyc/page.tsx:28: trailing whitespace.
+[32m+[m[41m            [m
+src/app/onboarding/kyc/page.tsx:37: trailing whitespace.
+[32m+[m[41m        [m
+src/app/onboarding/kyc/page.tsx:40: trailing whitespace.
+[32m+[m[32m          <Link[m[41m [m
+src/app/onboarding/kyc/page.tsx:41: trailing whitespace.
+[32m+[m[32m            href="/onboarding/personal-information"[m[41m [m
+src/app/onboarding/kyc/page.tsx:48: trailing whitespace.
+[32m+[m[41m   [m
+src/app/onboarding/kyc/page.tsx:53: new blank line at EOF.
+src/app/onboarding/personal-information/page.tsx:24: trailing whitespace.
+[32m+[m[41m [m
+src/app/onboarding/personal-information/page.tsx:29: trailing whitespace.
+[32m+[m[41m  [m
+src/app/onboarding/personal-information/page.tsx:30: trailing whitespace.
+[32m+[m[41m  [m
+src/app/onboarding/personal-information/page.tsx:43: trailing whitespace.
+[32m+[m[41m               [m
+src/app/onboarding/personal-information/page.tsx:51: trailing whitespace.
+[32m+[m[41m        [m
+src/app/onboarding/personal-information/page.tsx:54: trailing whitespace.
+[32m+[m[41m            [m
+src/app/onboarding/personal-information/page.tsx:59: trailing whitespace.
+[32m+[m[32m                <input[m[41m [m
+src/app/onboarding/personal-information/page.tsx:60: trailing whitespace.
+[32m+[m[32m                  type="text"[m[41m [m
+src/app/onboarding/personal-information/page.tsx:61: trailing whitespace.
+[32m+[m[32m                  id="FN"[m[41m [m
+src/app/onboarding/personal-information/page.tsx:62: trailing whitespace.
+[32m+[m[32m                  placeholder="John mark"[m[41m [m
+src/app/onboarding/personal-information/page.tsx:63: trailing whitespace.
+[32m+[m[32m                  {...register("fullName")}[m[41m [m
+src/app/onboarding/personal-information/page.tsx:71: trailing whitespace.
+[32m+[m[32m                <input[m[41m [m
+src/app/onboarding/personal-information/page.tsx:72: trailing whitespace.
+[32m+[m[32m                  type="text"[m[41m [m
+src/app/onboarding/personal-information/page.tsx:73: trailing whitespace.
+[32m+[m[32m                  id="email"[m[41m [m
+src/app/onboarding/personal-information/page.tsx:74: trailing whitespace.
+[32m+[m[32m                  placeholder="john.mark@example.com"[m[41m [m
+src/app/onboarding/personal-information/page.tsx:75: trailing whitespace.
+[32m+[m[32m                  {...register("email")}[m[41m [m
+src/app/onboarding/personal-information/page.tsx:86: trailing whitespace.
+[32m+[m[32m                <input[m[41m [m
+src/app/onboarding/personal-information/page.tsx:87: trailing whitespace.
+[32m+[m[32m                  type="text"[m[41m [m
+src/app/onboarding/personal-information/page.tsx:88: trailing whitespace.
+[32m+[m[32m                  inputMode="numeric"[m[41m [m
+src/app/onboarding/personal-information/page.tsx:89: trailing whitespace.
+[32m+[m[32m                  minLength={10}[m[41m [m
+src/app/onboarding/personal-information/page.tsx:90: trailing whitespace.
+[32m+[m[32m                  id="phn"[m[41m [m
+src/app/onboarding/personal-information/page.tsx:91: trailing whitespace.
+[32m+[m[32m                  placeholder="8012345678"[m[41m [m
+src/app/onboarding/personal-information/page.tsx:92: trailing whitespace.
+[32m+[m[32m                  {...register("phone")}[m[41m [m
+src/app/onboarding/personal-information/page.tsx:93: trailing whitespace.
+[32m+[m[32m                  maxLength={10}[m[41m [m
+src/app/onboarding/personal-information/page.tsx:100: trailing whitespace.
+[32m+[m[32m                <label htmlFor="dob" className="text-black text-left text-sm font-medium">Date of Birth</label>[m[41m [m
+src/app/onboarding/personal-information/page.tsx:101: trailing whitespace.
+[32m+[m[32m                <input[m[41m [m
+src/app/onboarding/personal-information/page.tsx:102: trailing whitespace.
+[32m+[m[32m                  type="date"[m[41m [m
+src/app/onboarding/personal-information/page.tsx:104: trailing whitespace.
+[32m+[m[32m                  id="dob"[m[41m [m
+src/app/onboarding/personal-information/page.tsx:105: trailing whitespace.
+[32m+[m[32m                  {...register("dateofBirth")}[m[41m [m
+src/app/onboarding/personal-information/page.tsx:119: trailing whitespace.
+[32m+[m[32m            </Link>[m[41m [m
+src/app/onboarding/personal-information/page.tsx:124: trailing whitespace.
+[32m+[m[32m            </button>[m[41m [m
+src/app/onboarding/personal-information/page.tsx:128: trailing whitespace.
+[32m+[m[41m        [m
+src/app/onboarding/success/page.tsx:51: trailing whitespace.
+[32m+[m[41m           [m
+src/app/onboarding/verification/page.tsx:30: trailing whitespace.
+[32m+[m[32m      <div className="w-full justify-center mt-4 md:max-w-xl ">[m[41m [m
+src/app/onboarding/verification/page.tsx:53: trailing whitespace.
+[32m+[m[41m                [m
+src/app/onboarding/verification/page.tsx:58: trailing whitespace.
+[32
