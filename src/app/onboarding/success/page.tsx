@@ -1,6 +1,7 @@
 import OnboardingHeader from "@/app/components/onboarding/onboardingHeader";
 import ProgressIndicator from "@/app/components/onboarding/progressIndicator";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check,  } from "lucide-react";
+import Link from "next/link";
 
 export default function Success() {
   return (
@@ -49,10 +50,10 @@ export default function Success() {
 
             {/* CTA */}
 
-            <button className="bg-indigo-500 px-10 sm:px-10 py-3 flex items-center  mt-8 justify-center gap-2 text-white rounded-sm w-full">
+            <Link href="/wallet" className="bg-indigo-500 px-10 sm:px-10 py-3 flex items-center  mt-8 justify-center gap-2 text-white rounded-sm w-full">
               <p>Go to Dashboard</p>
               <ArrowRight aria-hidden="true" className="w-5 h-5" />
-            </button>
+            </Link>
           </div>
         </div>
       </main>
