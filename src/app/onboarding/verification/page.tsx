@@ -32,8 +32,8 @@ const router = useRouter()
          <ProgressIndicator currentStep={4} />
         </div>
             <div className="flex flex-col items-center gap-4 px-6 mt-4">
-          <h1 className="text-4xl font-bold">Confirm it&apos;s really you</h1>
-    <p className="text-gray-500 font-medium ">we have sent a 6-digit code to your phone number to verify your identity.</p>
+          <h1 className="text-4xl font-bold text-black">Confirm it&apos;s really you</h1>
+    <p className="text-gray-500 font-medium text-black">we have sent a 6-digit code to your phone number to verify your identity.</p>
         <section className="flex p-4 flex-col gap-4 items-center">
           <div className="flex gap-3 p-4 bg-indigo-100 rounded-sm w-full">
             <MessageSquareCode className="w-10 h-15 text-indigo-500"/>
@@ -41,7 +41,7 @@ const router = useRouter()
             <b className="text-indigo-500">change</b>
           </div>
           {/* OTP code input */}
-          <div className="flex gap-2">
+          <div className="flex gap-2 text-black border-black">
             {otp.map((digit, index)=>(
               <input key={index} type="text" inputMode="numeric" maxLength={1}
               ref={(el) => {inputRefs.current[index] = el}}
@@ -67,7 +67,7 @@ inputRefs.current[index - 1]?.focus()
             )
             )}
           </div>
-          <p> Didn&apos;t receive the code?{""}{ secondsLeft > 0 ?(<span className="text-indigo-500 font-bold ">Resend in 00:{secondsLeft.toString().padStart(2, "0")}</span>
+          <p className="text-black"> Didn&apos;t receive the code?{""}{ secondsLeft > 0 ?(<span className="text-indigo-500 font-bold ">Resend in 00:{secondsLeft.toString().padStart(2, "0")}</span>
           ):(
             <button type="button" className="text-indigo-500 font-bold" onClick={() => setSecondsList(28)}>Resend </button>
             )}</p>

@@ -11,19 +11,20 @@ type TransferState = {
   status: 'IDLE' | 'SUBMITTING' | 'CHECKING' | 'SUCCESS' | 'FAILED';
   errorMessage: string | null;
    hasAttemptedSubmit: boolean;
+    wasDebited: boolean
 };
 
 type TransferAction = 
   | { type: 'START_SUBMISSION' }
   | { type: 'SET_CHECKING'}
   | { type: 'SET_SUCCESS' }
-  | { type: 'SET_FAILURE'; payload: string }
+  | { type: 'SET_FAILURE'; payload: string ; wasDebited: boolean}
   | {type: 'SUBMIT_ATTEMPT_FAILED'};
 
 function transferReducer(state: TransferState, action: TransferAction): TransferState {
   switch (action.type) {
     case 'START_SUBMISSION':
-      return {...state, status: 'SUBMITTING', errorMessage: null };
+      return {...state, status: 'SUBMITTING', errorMessage: null, wasDebited:false };
 
 case 'SET_CHECKING':
   return {
@@ -38,7 +39,7 @@ case 'SET_CHECKING':
 
     
     case'SET_FAILURE':
-    return{...state, status:'FAILED', errorMessage:action.payload}
+    return{...state, status:'FAILED', errorMessage:action.payload ,wasDebited:action.wasDebited}
     
     case 'SUBMIT_ATTEMPT_FAILED':
   return { ...state, hasAttemptedSubmit: true };
@@ -59,7 +60,8 @@ const [amount, setAmount] = React.useState<string>("");
 const [state, dispatch] = React.useReducer(transferReducer, {
   status: 'IDLE',
   errorMessage: null,
-  hasAttemptedSubmit: false
+  hasAttemptedSubmit: false,
+  wasDebited:false
 });
 // idepotency key to generate a unique key on transfer so even if the user retries after a timeout it sens the same key
 const idempotencyKeyRef = React.useRef<string | null>(null);
@@ -102,7 +104,9 @@ if (!idempotencyKeyRef.current) {
     if (response.ok && data.success) {
      dispatch({type: 'SET_SUCCESS'})
     } else {
-  dispatch({ type: 'SET_FAILURE', payload: data.error || 'Transfer failed' })
+        const isPostDebitFailure = response.status >= 500
+  dispatch({ type: 'SET_FAILURE', payload: data.error || 'Transfer failed', wasDebited: isPostDebitFailure})
+  
     }
   } catch (error) {
   dispatch({ type: 'SET_CHECKING' })
@@ -132,11 +136,17 @@ if (!idempotencyKeyRef.current) {
           <h1 className="text-lg font-bold text-gray-800 tracking-tight">Send Money</h1>
         </header>
         <>
-{state.status === 'FAILED' && (
-      <div className="mb-4 p-3 bg-red-50 border border-red-200 rounded-sm text-xs text-red-600 font-medium">
-        {state.errorMessage}
-      </div>
+
+    {state.status === 'FAILED' && (
+  <div className="mb-4 p-3 bg-red-50 border border-red-200 rounded-sm text-xs text-red-600 font-medium flex items-center justify-between gap-2">
+    <span>{state.errorMessage}</span>
+    {state.wasDebited && (
+      <Link href="/disputes" className="shrink-0 underline font-bold text-red-700 hover:text-red-900">
+        Track 24h Reversal →
+      </Link>
     )}
+  </div>
+)}
     {state.status === 'CHECKING' && (
       <div className="mb-4 p-3 bg-yellow-50 border border-yellow-200 rounded-sm text-xs text-yellow-600 font-medium">
         {state.errorMessage}

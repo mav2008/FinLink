@@ -27,10 +27,23 @@ export async function POST(request: Request) {
 
   // STEP 2: Simulate 2-second external bank gateway delay
   await new Promise((resolve) => setTimeout(resolve, 2000));
-  const isGatewaySuccess = Math.random() > 0.1; // 40% success rate
+  const isGatewaySuccess = Math.random() > 0.3; // 40% success rate
 
-  // STEP 3: Final Settlement
-  serverLedger.pendingHoldMinor -= amountMinor; // Release the hold either way
+
+// STEP 3: Final Settlement
+if (isGatewaySuccess) {
+  serverLedger.pendingHoldMinor -= amountMinor; // Release hold because money left the bank
+  newTx.status = 'POSTED';
+  return NextResponse.json({ success: true, transaction: newTx });
+} else {
+  // Do NOT refund availableBalanceMinor yet! Keep amountMinor trapped in pendingHoldMinor
+  newTx.status = 'FAILED';
+  return NextResponse.json(
+    { success: false, error: 'Switch timeout: Funds held in 24h reversal queue' },
+    { status: 502 }
+  );
+}
+
 
   if (isGatewaySuccess) {
     newTx.status= 'POSTED'
