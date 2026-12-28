@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import React from 'react';
-import { TransactionRecord } from '../api/ledger/route'
+import { TransactionRecord } from '../api/ledger/store'
 
 
 

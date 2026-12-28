@@ -1,5 +1,5 @@
 "use client";
-import { TransactionRecord } from '../api/ledger/route';
+import { TransactionRecord } from '../api/ledger/store';
 
 
 import React from 'react';

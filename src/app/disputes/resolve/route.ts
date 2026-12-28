@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { serverLedger } from '@/app/api/ledger/route';
+import { serverLedger } from '@/app/api/ledger/store';
 
 export async function POST(request: Request) {
   const { txId } = await request.json();

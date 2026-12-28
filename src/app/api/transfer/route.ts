@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { serverLedger, TransactionRecord } from '../ledger/route';
+import { serverLedger, TransactionRecord } from '../ledger/store';
 
 export async function POST(request: Request) {
   const { bank, accountNumber, amountNaira ,idempotencyKey} = await request.json();
